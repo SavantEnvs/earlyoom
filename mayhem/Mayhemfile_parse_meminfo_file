@@ -1,0 +1,11 @@
+project: savantenvs/earlyoom
+target: parse_meminfo_file
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/parse_meminfo_file/testsuite
+
+cmds:
+  - cmd: /mayhem/mayhem/out/parse_meminfo_file @@
+    afl: true
+    dictionary: /mayhem/mayhem/parse_meminfo_file/parse_meminfo_file.dict
+    timeout: 5

@@ -1,0 +1,10 @@
+project: savantenvs/earlyoom
+target: fuzz_find_largest_process
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_find_largest_process/testsuite
+
+cmds:
+  - cmd: /mayhem/mayhem/out/fuzz_find_largest_process
+    libfuzzer: true
+    timeout: 5

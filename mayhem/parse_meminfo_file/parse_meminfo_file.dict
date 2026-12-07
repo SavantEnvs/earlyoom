@@ -1,0 +1,17 @@
+# /proc/meminfo keys parse_meminfo() and available_guesstimate() look up (meminfo.c), the unit
+# suffix, and the long long extremes strtoll saturates at.
+"MemTotal:"
+"SwapTotal:"
+"AnonPages:"
+"SwapFree:"
+"MemAvailable:"
+"Cached:"
+"MemFree:"
+"Buffers:"
+"Shmem:"
+" kB\x0a"
+"9223372036854775807"
+"-9223372036854775808"
+"18446744073709551615"
+"-1"
+"0"

@@ -1,0 +1,10 @@
+project: savantenvs/earlyoom
+target: fuzz_parse_term_kill_tuple
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_parse_term_kill_tuple/testsuite
+
+cmds:
+  - cmd: /mayhem/mayhem/out/fuzz_parse_term_kill_tuple
+    libfuzzer: true
+    timeout: 5
